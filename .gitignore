@@ -1,0 +1,5 @@
+node_modules/
+.next/
+out/
+icon-sources/.trace-tmp/
+__pycache__/
